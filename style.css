@@ -8,6 +8,7 @@
         flex-direction: column;
         align-items: center;
         font-family: "Karla", sans-serif;
+        height: 760px;
     }
     .card{
         width: 290px;
@@ -105,6 +106,7 @@
     }
     footer{
         display: none;
+        margin-bottom: 100px;
     }
 }
 
